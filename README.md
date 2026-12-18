@@ -134,3 +134,19 @@ This project provided practical experience in network reconnaissance and service
 The investigation demonstrated how an open network port can be traced to a Windows service and its associated executable.
 
 The presence of an open port alone does not establish a security vulnerability. Further analysis is required to understand the application's purpose and assess its network exposure.
+
+---
+
+# Project Evidence
+
+## 1. Host Discovery and Port Scanning
+
+![Nmap Scan](host-discovery%26post%20service-scan.png.jpeg)
+
+## 2. Windows Service Investigation
+
+![Windows Service](windows-service-investigation.png)
+
+## 3. Digital Signature Verification
+
+![Signature Verification](signature-verification.png)

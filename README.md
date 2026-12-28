@@ -150,3 +150,37 @@ The presence of an open port alone does not establish a security vulnerability. 
 ## 3. Digital Signature Verification
 
 ![Signature Verification](signature-verification.png)
+
+---
+
+## 8. Operating System Detection
+
+### Command
+
+```bash
+sudo nmap -O WINDOWS_IP
+```
+
+### Observations
+
+- Device Type: General Purpose
+- Exact OS Identification: Not found
+- Possible fingerprint matches:
+  - FreeBSD 6.x: 88%
+  - Microsoft Windows 2008: 85%
+- Nmap reported non-ideal test conditions.
+
+### Analysis
+
+Nmap attempted to identify the operating system
+using TCP/IP stack fingerprinting.
+
+The results were inconclusive and did not
+confirm the target operating system.
+
+### Learning Outcomes
+
+- Understood OS fingerprinting.
+- Learned how Nmap estimates operating systems.
+- Understood the limitations of OS detection.
+- Learned why filtered ports can affect detection accuracy.

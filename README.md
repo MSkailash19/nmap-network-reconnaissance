@@ -148,7 +148,7 @@ The presence of an open port alone does not establish a security vulnerability. 
 
 ## 3. Digital Signature Verification
 
-![Digital Signature Verification](./signature-verification.png)
+![Digital Signature Verification](./signature-verification..png)
 
 ---
 

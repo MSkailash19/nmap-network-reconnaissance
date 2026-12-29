@@ -141,7 +141,7 @@ The presence of an open port alone does not establish a security vulnerability. 
 
 ## 1. Host Discovery and Port Scanning
 
-![Nmap Scan](host-discovery%26post%20service-scan.png.jpeg)
+![Nmap Host Discovery and Service Scan](nmap-host-discovery-scan.jpeg)
 
 ## 2. Windows Service Investigation
 

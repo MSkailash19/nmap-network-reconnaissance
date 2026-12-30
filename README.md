@@ -118,6 +118,74 @@ Observed results:
 
 The executable's digital signature was successfully verified.
 
+## 8. Operating System Detection
+
+### Command
+
+```bash
+sudo nmap -O WINDOWS_IP
+```
+
+### Observations
+
+- Device Type: General Purpose
+- Exact OS Identification: Not found
+- Possible fingerprint matches:
+  - FreeBSD 6.x: 88%
+  - Microsoft Windows 2008: 85%
+- Nmap reported non-ideal test conditions.
+
+### Analysis
+
+Nmap attempted to identify the operating system
+using TCP/IP stack fingerprinting.
+
+The results were inconclusive and did not
+confirm the target operating system.
+
+### Learning Outcomes
+
+- Understood OS fingerprinting.
+- Learned how Nmap estimates operating systems.
+- Understood the limitations of OS detection.
+- Learned why filtered ports can affect detection accuracy.
+
+## Scan Results Management
+
+### Saving Scan Results
+
+Command:
+
+```bash
+sudo nmap -sS -sV -p 9009 --reason -oA ~/nmap-lab/windows-9009 WINDOWS_IP
+```
+
+Nmap generated three output files:
+
+- windows-9009.nmap
+- windows-9009.xml
+- windows-9009.gnmap
+
+The files were verified using the `ls` command and inspected using `cat`.
+
+### Scan Comparison
+
+Two consecutive scans were performed against the same Windows PC.
+
+Observations:
+
+- Both scans identified TCP port 9009 as open.
+- The service identification remained consistent.
+- No change in the observed port state was found.
+- Scan timestamps and durations differed.
+
+### Learning Outcome
+
+Learned how to preserve Nmap scan evidence,
+read saved reports and compare results
+between network investigations.
+
+
 ## 8. Key Learnings
 
 - Practised network host discovery using Nmap.
@@ -152,34 +220,3 @@ The presence of an open port alone does not establish a security vulnerability. 
 
 ---
 
-## 8. Operating System Detection
-
-### Command
-
-```bash
-sudo nmap -O WINDOWS_IP
-```
-
-### Observations
-
-- Device Type: General Purpose
-- Exact OS Identification: Not found
-- Possible fingerprint matches:
-  - FreeBSD 6.x: 88%
-  - Microsoft Windows 2008: 85%
-- Nmap reported non-ideal test conditions.
-
-### Analysis
-
-Nmap attempted to identify the operating system
-using TCP/IP stack fingerprinting.
-
-The results were inconclusive and did not
-confirm the target operating system.
-
-### Learning Outcomes
-
-- Understood OS fingerprinting.
-- Learned how Nmap estimates operating systems.
-- Understood the limitations of OS detection.
-- Learned why filtered ports can affect detection accuracy.
